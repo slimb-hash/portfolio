@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bon Berry — Développeur</title>
+<meta name="description" content="Portfolio de développeur — projets, compétences et parcours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ BARRE D'ONGLETS (façon VS Code) ============ -->
+<nav class="tabbar" id="tabbar">
+  <div class="tabbar__inner">
+    <div class="tabbar__brand">
+      <span class="tabbar__dot"></span>
+      portfolio
+    </div>
+    <div class="tabbar__tabs">
+      <a href="#accueil" class="tab is-active" data-tab>accueil.html</a>
+      <a href="#a-propos" class="tab" data-tab>a-propos.md</a>
+      <a href="#projets" class="tab" data-tab>projets.js</a>
+      <a href="#competences" class="tab" data-tab>competences.json</a>
+      <a href="#parcours" class="tab" data-tab>parcours.log</a>
+      <a href="#contact" class="tab" data-tab>contact.txt</a>
+    </div>
+    <button class="tabbar__menu" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Menu mobile -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#accueil" data-tab>accueil.html</a>
+  <a href="#a-propos" data-tab>a propos</a>
+  <a href="#projets" data-tab>projets</a>
+  <a href="#competences" data-tab>competences</a>
+  <a href="#parcours" data-tab>parcours</a>
+  <a href="#contact" data-tab>contact</a>
+</div>
+
+<main>
+
+  <!-- ============ HERO / ACCUEIL ============ -->
+  <section id="accueil" class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__grid">
+
+      <div class="hero__content">
+        <p class="eyebrow"><span class="eyebrow__bracket">&lt;</span>développeur full-stack<span class="eyebrow__bracket">/&gt;</span></p>
+        <h1 class="hero__title">
+          Bon Berry Bahire<span class="hero__cursor" aria-hidden="true"></span>
+        </h1>
+        <p class="hero__subtitle">
+          Étudiant en informatique à l'UQO, basé entre Ottawa et Gatineau.
+          Je construis des applications complètes — du frontend React jusqu'aux
+          bases de données — avec une obsession pour le code propre et les
+          interfaces qui font du sens.
+        </p>
+        <div class="hero__actions">
+          <a href="#projets" class="btn btn--primary" data-tab>Voir mes projets</a>
+          <a href="#contact" class="btn btn--ghost" data-tab>Me contacter</a>
+        </div>
+        <div class="hero__stack">
+          <span class="stack-label">stack actuelle :</span>
+          <span class="stack-pill">React</span>
+          <span class="stack-pill">Node.js</span>
+          <span class="stack-pill">C# / .NET</span>
+          <span class="stack-pill">javascript</span>
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">SQL</span>
+        </div>
+      </div>
+
+      <div class="hero__portrait">
+        <div class="portrait-frame">
+          <!--
+            ===================================================================
+            METS TA PHOTO ICI :
+            1. Place ton fichier image dans le dossier /assets
+            2. Renomme-le "photo.jpg" (ou change le nom ci-dessous)
+            3. Remplace la ligne en dessous par :
+               <img src="assets/photo.jpg" alt="Photo de Bonberry">
+            ===================================================================
+          -->
+          <img src="assets/photo.jpg" alt="Photo de Bonberry" class="portrait-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="portrait-placeholder">
+            <span>📷</span>
+            <p>Glisse ta photo dans<br><code>/assets/photo.jpg</code></p>
+          </div>
+          <div class="portrait-tag">
+            <span class="dot dot--green"></span> en ligne
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-hint__line"></div>
+    </div>
+  </section>
+
+  <!-- ============ À PROPOS ============ -->
+  <section id="a-propos" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="file-tag">a-propos.md</span>
+        <h2 class="section-title">Qui je suis</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Je m'appelle <strong>Bonberry</strong>. Je suis étudiant en informatique
+            à l'UQO (Université du Québec en Outaouais), originaire de la région
+            Ottawa–Gatineau, francophone, et passionné par la création d'applications
+            qui résolvent de vrais problèmes plutôt que des exercices théoriques.
+          </p>
+          <p>
+            Ce qui m'intéresse, c'est le développement <strong>full-stack</strong> :
+            comprendre comment une interface utilisateur, une API et une base de
+            données s'assemblent pour former quelque chose d'utile. J'aime autant
+            structurer une architecture propre que peaufiner les détails visuels
+            d'une interface.
+          </p>
+          <p>
+            En dehors du code, je suis un mordu de basketball (NBA) et je passe
+            pas mal de temps au gym. Je crois que la discipline qu'on développe
+            dans un domaine — sport, code, peu importe — finit toujours par
+            déteindre sur les autres.
+          </p>
+        </div>
+
+        <div class="about__facts">
+          <div class="fact-card">
+            <span class="fact-card__label">localisation</span>
+            <span class="fact-card__value">Ottawa–Gatineau, QC/ON</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-card__label">langue</span>
+            <span class="fact-card__value">Français (langue maternelle)</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-card__label">formation</span>
+            <span class="fact-card__value">Informatique — UQO</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-card__label">intérêts</span>
+            <span class="fact-card__value">NBA · Fitness · Dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJETS ============ -->
+  <section id="projets" class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="file-tag">projets.js</span>
+        <h2 class="section-title">Ce que j'ai construit</h2>
+      </div>
+
+      <div class="projects">
+
+        <article class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__index">01</span>
+            <span class="project-card__status">terminé</span>
+          </div>
+          <h3 class="project-card__title">BudgetWise</h3>
+          <p class="project-card__desc">
+            Application complète de gestion de budget personnel. Frontend en
+            JavaScript vanille, backend Flask, avec une page de paramètres et
+            gestion de mot de passe. Déployée en production sur Netlify et Railway.
+          </p>
+          <ul class="project-card__tags">
+            <li>JavaScript</li>
+            <li>Flask</li>
+            <li>Netlify</li>
+            <li>Railway</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__index">02</span>
+            <span class="project-card__status">terminé</span>
+          </div>
+          <h3 class="project-card__title">Covoiturage La Cité</h3>
+          <p class="project-card__desc">
+            Plateforme de covoiturage développée en équipe : React + Vite côté
+            client, Node.js + Express côté serveur, SQLite pour la persistance.
+            Documentation complète avec diagrammes UML et manuels utilisateur.
+          </p>
+          <ul class="project-card__tags">
+            <li>React</li>
+            <li>Vite</li>
+            <li>Express</li>
+            <li>SQLite</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__index">03</span>
+            <span class="project-card__status">terminé</span>
+          </div>
+          <h3 class="project-card__title">BiblioManager (WPF &amp; MAUI)</h3>
+          <p class="project-card__desc">
+            Système de gestion de bibliothèque construit en C#. Version bureau
+            avec WPF, MahApps.Metro et Entity Framework Core, puis portée vers
+            .NET MAUI pour le multiplateforme.
+          </p>
+          <ul class="project-card__tags">
+            <li>C#</li>
+            <li>WPF</li>
+            <li>.NET MAUI</li>
+            <li>EF Core</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPÉTENCES ============ -->
+  <section id="competences" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="file-tag">competences.json</span>
+        <h2 class="section-title">Mes outils</h2>
+      </div>
+
+      <div class="skills">
+        <div class="skills__group">
+          <h3 class="skills__category">Langages</h3>
+          <div class="skills__items">
+            <span class="skill-chip">JavaScript</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">C#</span>
+            <span class="skill-chip">Swift</span>
+            <span class="skill-chip">SQL</span>
+          </div>
+        </div>
+        <div class="skills__group">
+          <h3 class="skills__category">Frontend</h3>
+          <div class="skills__items">
+            <span class="skill-chip">React</span>
+            <span class="skill-chip">Next.js</span>
+            <span class="skill-chip">HTML / CSS</span>
+            <span class="skill-chip">SwiftUI</span>
+          </div>
+        </div>
+        <div class="skills__group">
+          <h3 class="skills__category">Backend &amp; données</h3>
+          <div class="skills__items">
+            <span class="skill-chip">Node.js</span>
+            <span class="skill-chip">Express</span>
+            <span class="skill-chip">Flask</span>
+            <span class="skill-chip">.NET / EF Core</span>
+            <span class="skill-chip">SQLite</span>
+            <span class="skill-chip">MongoDB</span>
+            <span class="skill-chip">Cassandra</span>
+          </div>
+        </div>
+        <div class="skills__group">
+          <h3 class="skills__category">Outils</h3>
+          <div class="skills__items">
+            <span class="skill-chip">Git / GitHub</span>
+            <span class="skill-chip">VS Code</span>
+            <span class="skill-chip">Visual Studio</span>
+            <span class="skill-chip">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARCOURS ============ -->
+  <section id="parcours" class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="file-tag">parcours.log</span>
+        <h2 class="section-title">Mon parcours</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">En cours</span>
+            <h3 class="timeline__title">Baccalauréat en informatique</h3>
+            <p class="timeline__desc">Université du Québec en Outaouais (UQO)</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <span class="timeline__date">Complété</span>
+            <h3 class="timeline__title">DEC en Programmation informatique</h3>
+            <p class="timeline__desc">Collège La Cité — Algorithmique, structures de données, bases de données NoSQL et relationnelles, développement mobile et web.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="file-tag">contact.txt</span>
+        <h2 class="section-title">Discutons</h2>
+      </div>
+
+      <div class="contact__grid">
+        <p class="contact__intro">
+          Une question, une opportunité, ou juste envie de parler basketball ?
+          Mes coordonnées sont juste ici.
+        </p>
+
+        <div class="contact__links">
+          <!-- Remplace les liens ci-dessous par tes vraies coordonnées -->
+          <a href="mailto:ton-email@exemple.com" class="contact-link">
+            <span class="contact-link__icon">✉</span>
+            <span class="contact-link__text">
+              <span class="contact-link__label">email</span>
+              bonberrybahire@gmail.com
+            </span>
+          </a>
+          <a href="https://linkedin.com/in/ton-profil" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link__icon">in</span>
+            <span class="contact-link__text">
+              <span class="contact-link__label">linkedin</span>
+              https://www.linkedin.com/in/bonberry-bahire-4368921a9/
+            </span>
+          </a>
+          <a href="https://github.com/ton-username" target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-link__icon">&lt;/&gt;</span>
+            <span class="contact-link__text">
+              <span class="contact-link__label">github</span>
+              https://github.com/repos
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year"></span> Bonberry</span>
+    <span class="footer__sep">·</span>
+    
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
